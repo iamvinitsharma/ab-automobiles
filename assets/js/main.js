@@ -1,4 +1,4 @@
-// AB Automobiles — site interactions
+// AB Automobiles - site interactions
 (function () {
   var PHONE = "918917789115";
 
